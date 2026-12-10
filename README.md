@@ -30,10 +30,8 @@ No se requiere configuración adicional para conectarse al backend.
 La app requiere inicio de sesión.
 
 **Cuenta de prueba:**
-- Correo: `PENDIENTE`
-- Contraseña: `PENDIENTE`
-
-> Reemplaza estos datos por la cuenta de prueba entregada para evaluación.
+- Correo: `admin@iub.co`
+- Contraseña: `KICHOlyn2`
 
 ## Módulos incluidos
 - Inicio de sesión
